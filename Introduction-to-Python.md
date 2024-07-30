@@ -144,6 +144,91 @@ Reference:
 
 https://jupyter.org/
 
+#### Installing JupyterLab
+
+``` bash
+$ conda activate training1  
+$ cd /opt/miniconda3/envs/training1
+$ pip install jupyterlab  
+...
+$ jupyter lab
+```
+
+Jupyter Lab is a web based IDE environment.
+
+
+#### Installing Jupyter Notebook
+
+``` bash
+$ pip install notebook  
+$ jupyter notebook  
+```
+
+Jupyter Notebook is a simplified version of JupyterLab.
+
+In the web page that is displayed, select `New`->`Python 3 (ipykernel)`. This will create a new file named _Untitled.ipynb_, which 
+you can rename if you wish.
+
+Double click on this file to open it.
+
+IMAGE HERE
+
+This page allows code to be entered and run, but rather than being a single file it is a selection of snippets.
+
+In the text box, enter `print('Hi There') and press Command-Return.
+You should see your message displayed, and the cursor remains in the same text box.
+
+IMAGE HERE
+
+Now change the message to 'Goodbye' (or whatever you choose) and press *SHIFT*-Return.
+
+This will run the code again, but this time it will open a new text box so you can try different code.
+
+This time enter `a = 10` and run the command with SHIFT-Return.
+
+In the next text box enter `print(a)` and run it.
+
+Note that the value of _a_ is retained - these code snippets maintain context, and are part of the same program.
+
+
+IMAGE HERE
+
+At any time you can go back to any previous code snippets and edit or re-run them.
+
+The snippets can be multi-line, and contain as much code as you wish.
+
+#### Where is this useful?
+
+This _notebook_ functionality is great when you are learning a new language, because as a side effect of trying things out you keep a
+record of everything you've tried. You can refer back to the notebook at any time.
+
+This functionality is also really useful to keep a back trace of everything you try while experiementing.
+
+_Data Science_ is the task of trying to understand data to predict things.
+For example, "What wave formations cause the most damage to a coastline?".
+This may involve thousands of variables over an extended period, regarding waves in the ocean, weather patterns, and metrics
+about erosion and other factors".
+
+Other examples might be trying to determine how the layout of a supermarket affects sales of various products.
+
+Such correlations are generally not obvious, and might actually be extremely complex. The reason it is called _Data Science_ is
+because it uses the "scientific method" to try to understand the data:
+1. come up with a hypothesis (a theory)
+2. perform experiments
+3. analyse the results to see if they support the hypothesis
+4. Adjust the theory and start again.
+
+_Machine Learning_ (ML) is where you let software try to find patterns in the data, by applying various prediction algorithms to the data.
+
+The relevance here, is that Jupyter notebooks allows you to run steps and code snippets over and over with slight changes. For example:
+
+1. Load data from a file or database.
+2. Massage the data into a different format.
+3. Try out an algorithm to look for patterns in the data.
+4. Use graphs, tables and other forms to display any correlations found.
+
+## Importing packages
 
 
 
+## Summary
