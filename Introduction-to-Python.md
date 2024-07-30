@@ -171,14 +171,14 @@ you can rename if you wish.
 
 Double click on this file to open it.
 
-IMAGE HERE
+![2024-07-30_21-59-12](https://github.com/user-attachments/assets/a7479b4f-80c4-4f8a-bcc9-f3734f405c18)
 
 This page allows code to be entered and run, but rather than being a single file it is a selection of snippets.
 
 In the text box, enter `print('Hi There') and press Command-Return.
 You should see your message displayed, and the cursor remains in the same text box.
 
-IMAGE HERE
+![2024-07-30_22-48-10](https://github.com/user-attachments/assets/490d3753-146b-4b3f-b2da-8cd80006a752)
 
 Now change the message to 'Goodbye' (or whatever you choose) and press *SHIFT*-Return.
 
@@ -190,8 +190,7 @@ In the next text box enter `print(a)` and run it.
 
 Note that the value of _a_ is retained - these code snippets maintain context, and are part of the same program.
 
-
-IMAGE HERE
+![2024-07-30_22-11-57](https://github.com/user-attachments/assets/c3fabec2-b78e-4361-a951-ac118813e818)
 
 At any time you can go back to any previous code snippets and edit or re-run them.
 
@@ -240,6 +239,9 @@ import datetime
 now = datetime.datetime.now()
 print(now)
 ```
+
+![2024-07-30_22-31-37](https://github.com/user-attachments/assets/b1931944-d0ab-40ff-889c-4edceeb408b8)
+
 
 The `datetime` package is already on your machine, but if a package is missing it can be downloaded from the command line.
 
