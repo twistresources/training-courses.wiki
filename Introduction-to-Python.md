@@ -253,3 +253,8 @@ A list of packages can be found at https://pypi.org/.
 
 
 ## Summary
+
+This is hopefully enough to get you started with Python, and you can research the rest as you work on the other training courses using python.
+
+When you are already proficient with Java and/or Node, it's a pretty easy conversion. :-)
+
