@@ -227,7 +227,28 @@ The relevance here, is that Jupyter notebooks allows you to run steps and code s
 3. Try out an algorithm to look for patterns in the data.
 4. Use graphs, tables and other forms to display any correlations found.
 
+Jupyter really simplifies this iterative process, and allows you to leave and come back later, and review what you have already tried.
+
 ## Importing packages
+
+Like _npm_ and _maven_ python allows packages (called modules) to be downloaded and used by your code.
+
+Here's a simple example to try.
+
+``` python
+import datetime
+now = datetime.datetime.now()
+print(now)
+```
+
+The `datetime` package is already on your machine, but if a package is missing it can be downloaded from the command line.
+
+``` sh
+$ pip install <package name>
+```
+
+A list of packages can be found at https://pypi.org/.
+
 
 
 
