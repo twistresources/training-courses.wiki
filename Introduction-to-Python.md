@@ -144,7 +144,7 @@ Reference:
 
 https://jupyter.org/
 
-#### Installing JupyterLab
+### Installing JupyterLab
 
 ``` bash
 $ conda activate training1  
@@ -157,7 +157,7 @@ $ jupyter lab
 Jupyter Lab is a web based IDE environment.
 
 
-#### Installing Jupyter Notebook
+### Installing Jupyter Notebook
 
 ``` bash
 $ pip install notebook  
@@ -196,7 +196,7 @@ At any time you can go back to any previous code snippets and edit or re-run the
 
 The snippets can be multi-line, and contain as much code as you wish.
 
-#### Where is this useful?
+### Where is this useful?
 
 This _notebook_ functionality is great when you are learning a new language, because as a side effect of trying things out you keep a
 record of everything you've tried. You can refer back to the notebook at any time.
@@ -254,7 +254,7 @@ A list of packages can be found at https://pypi.org/.
 
 
 
-## Summary
+## 7. Summary
 
 This is hopefully enough to get you started with Python, and you can research the rest as you work on the other training courses using python. When you are already an expert with Java and/or NodeJS, it's a pretty easy conversion. :-)
 
