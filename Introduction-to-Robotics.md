@@ -1,4 +1,4 @@
-# Introduction to Robotics
+
 In this short course you work with an AR4 Robot, designed by Chris Annin of Annin Robotics.
 
 ![2024-07-31_09-09-23](https://github.com/user-attachments/assets/132ec05f-6f4e-4d56-b40a-4e8fd9a0bcaa)
@@ -75,17 +75,16 @@ Once connected, start the AR4 software.
 
 
 - Using the robot
-    - Warnings:
+    - Once again...
         - It can hurt you!
         - It can move unexpectedly!
         - It can move fast!
-        - red button
-        - loose wires or parts
-        - overshooting limits
+        - Be ready to use the red button
+        - Keep a watch for loose wires or parts
+        - Do not let it overshooting it's natural limits
     - Turning on and off (be careful!)
         - Support the robot
         - May move the joints gently if turned off
-    - The AR4 software
     - calibrating
         - why
         - how (the microswitches)
@@ -94,11 +93,15 @@ Once connected, start the AR4 software.
     - The actuators
         - servo
         - pneumatic
-    - Create a small program to cycle between points
-        - errors
-    - Create a small program to move a block between A and B
+#### Exercise 1
+Create a small program to cycle between points
+- watch out for errors
+- Phil will show you how to clear them
 
-#### Controlling the robot from python
+#### Exercise 2
+Create a small program to move a block between A and B
+
+## Controlling the robot from python
 
 - download the AR4 source code
 - walkthrough
@@ -106,7 +109,16 @@ Once connected, start the AR4 software.
 
 - Create a small program to move blocks from one place to another
 
-#### Digital Clock
+## Additional Project
+1. Create an AR4 program to do a Little dance
+    - waving hello
+    - Japanese-like fan dance
+    - other ideas
+
+2. Replicate the movements from a python program (we will use them later)
+
+## Long term team project #2
+Build a Digital Clock
 - seven segment displays
 - View my Javascript program to determine segment changes
 - Mount the panel tangentially to joint J1
@@ -116,11 +128,19 @@ Once connected, start the AR4 software.
 - Algorithm to place the blocks on the base when not in use
 - Full digital clock
 
-#### Little dance
-- add to the python program, functions for
-    - waving hand
-    - Japanese-like fan dance
-    - other ideas
+## Useme.tv
+This is another long term goal - Allowing the robot to be controlled using the Useme.tv software.
 
+[A video on Useme.tv](https://www.youtube.com/watch?v=eiubbMXZ0kw&t=1s)
+
+This project was shut down almost ten years ago, so it will need to be resurrected.
+
+- Fire up the backend server.
+- Get the client library working.
+- Convert the library to python.
+- Work out how to display the QR code, and also access the robot's serial port, on the control software.
+- Design a user interface.
+- Send commands to the robot.
+- Checks to ensure the robot is working correctly.
 
 
