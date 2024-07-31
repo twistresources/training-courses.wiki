@@ -4,7 +4,7 @@ These notes accompany a short course on learning to use Python.
 
 The user is expected to have experience with programming, typically Nodejs or Java.
 
-## Installing python
+## 1. Installing python
 
 Rather than using the default python installed on Macs, or installing a single, fixed version of Python on our machines, we'll use ***Conda***.
 
@@ -15,7 +15,7 @@ Conda is available within _Anaconda_ and _Miniconda_. They are basically the sam
 
 To install conda, Google "install conda mac" and follow the instructions to install miniconda.
 
-## Managing Environments (Projects)
+## 2. Managing Environments (Projects)
 References:  
 https://docs.conda.io/projects/conda/en/23.3.x/user-guide/getting-started.html  
 https://docs.conda.io/projects/conda/en/23.3.x/user-guide/cheatsheet.html  
@@ -65,7 +65,7 @@ that the prompt changes whenever you switch conda environment. For example, `(tr
 
 Note that each time you start a new Terminal you will need to activate the appropriate conda environment.
 
-## Hello World
+## 3. Hello World
 
 Change to the project directory.
 
@@ -116,7 +116,7 @@ This is equivalent to the javascript:
 console.log('Hello World')
 ```
 
-## Python Syntax
+## 4. Python Syntax
 We won't try to explain the syntax, but it is worth spending a few minutes to see that the code is similar to NodeJS, but as seen above has a slightly different syntax. Have a look through these references, and you can use them to work out the syntax as required as you write python code in the future.
 
 References:  
@@ -133,7 +133,7 @@ Exercise 1: Write a program to output the numbers from one to 50.
 
 
 
-## Jupyter
+## 5. Jupyter
 _Jupyter Notebook_ is web based interactive development environment. It's great for development where you need to repeatedly run code,
 or iteratively refine your code. It saves the history of all the code you run, and allows you to edit and rerun your code. That makes it
 great for saving "runable code snippets" as you learn a language.
@@ -228,7 +228,7 @@ The relevance here, is that Jupyter notebooks allows you to run steps and code s
 
 Jupyter really simplifies this iterative process, and allows you to leave and come back later, and review what you have already tried.
 
-## Importing packages
+## 6. Importing packages
 
 Like _npm_ and _maven_ python allows packages (called modules) to be downloaded and used by your code.
 
