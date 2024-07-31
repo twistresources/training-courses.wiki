@@ -71,8 +71,11 @@ b) Start the Remote Desktop app and create a new connection. You will need to co
 IP address, username and password should be displayed next to the robot.
 
 ## 4. Getting Started
-Once connected, start the AR4 software.
 
+References:
+https://www.anninrobotics.com/tutorials  
+
+Once connected, start the AR4 software.
 
 - Using the robot
     - Once again...
@@ -89,7 +92,7 @@ Once connected, start the AR4 software.
         - why
         - how (the microswitches)
     - Moving to a position (jogging)
-    - Programming with AR4 program language
+    - [Programming with AR4 program language](https://www.youtube.com/watch?v=G1nNh6MS-Gc)
     - The actuators
         - servo
         - pneumatic
@@ -101,7 +104,16 @@ Create a small program to cycle between points
 #### Exercise 2
 Create a small program to move a block between A and B
 
-## 5. Controlling the robot from python
+## 5. About Kinematics
+References:
+https://www.youtube.com/watch?v=FNuiNmoqaZM
+
+Kinematics is the complex mathematics used to calculate the positions of the joints required to place the gripper arm in a specific location.
+
+It is rather complicated - you don't need to understand the maths, but it is useful to understand what the maths does.
+
+
+## 6. Controlling the robot from python
 
 - download the AR4 source code
 - walkthrough
@@ -109,7 +121,7 @@ Create a small program to move a block between A and B
 
 - Create a small program to move blocks from one place to another
 
-## 6. Exercise / Challenge
+## 7. Exercise / Challenge
 1. Create an AR4 program to do a Little dance
     - waving hello
     - Japanese-like fan dance
@@ -117,7 +129,7 @@ Create a small program to move a block between A and B
 
 2. Replicate the movements from a python program (we will use them later)
 
-## 7. Long term team project
+## 8. Long term multi-team project
 Build a Digital Clock
 - seven segment displays
 - View my Javascript program to determine segment changes
@@ -128,7 +140,7 @@ Build a Digital Clock
 - Algorithm to place the blocks on the base when not in use
 - Full digital clock
 
-## 8. Useme.tv
+## 9. Useme.tv
 This is another long term goal - Allowing the robot to be controlled using the Useme.tv software.
 
 [A video on Useme.tv](https://www.youtube.com/watch?v=eiubbMXZ0kw&t=1s)
@@ -142,5 +154,3 @@ This project was shut down almost ten years ago, so it will need to be resurrect
 - Design a user interface.
 - Send commands to the robot.
 - Checks to ensure the robot is working correctly.
-
-
