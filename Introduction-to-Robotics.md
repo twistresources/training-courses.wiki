@@ -9,7 +9,7 @@ Details about his robots can be found on his [website](https://www.anninrobotics
 
 This course is hands-on, with Phil guiding you through the robot's use. These notes are an agenda, rather than specific instructions.
 
-## 1. WARNING!!!
+## 1. WARNING !!!
 
 ___For the safety of yourself, and of the robot itself, it must be treated with respect.___
 
@@ -70,7 +70,7 @@ a) On your laptop, download _Microsoft Remote Desktop_ from the App Store.
 b) Start the Remote Desktop app and create a new connection. You will need to connect to the same wifi network as the robot, and the
 IP address, username and password should be displayed next to the robot.
 
-## Getting Started
+## 4. Getting Started
 Once connected, start the AR4 software.
 
 
@@ -101,7 +101,7 @@ Create a small program to cycle between points
 #### Exercise 2
 Create a small program to move a block between A and B
 
-## Controlling the robot from python
+## 5. Controlling the robot from python
 
 - download the AR4 source code
 - walkthrough
@@ -109,7 +109,7 @@ Create a small program to move a block between A and B
 
 - Create a small program to move blocks from one place to another
 
-## Additional Project
+## 6. Exercise / Challenge
 1. Create an AR4 program to do a Little dance
     - waving hello
     - Japanese-like fan dance
@@ -117,7 +117,7 @@ Create a small program to move a block between A and B
 
 2. Replicate the movements from a python program (we will use them later)
 
-## Long term team project #2
+## 7. Long term team project
 Build a Digital Clock
 - seven segment displays
 - View my Javascript program to determine segment changes
@@ -128,7 +128,7 @@ Build a Digital Clock
 - Algorithm to place the blocks on the base when not in use
 - Full digital clock
 
-## Useme.tv
+## 8. Useme.tv
 This is another long term goal - Allowing the robot to be controlled using the Useme.tv software.
 
 [A video on Useme.tv](https://www.youtube.com/watch?v=eiubbMXZ0kw&t=1s)
