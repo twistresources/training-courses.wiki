@@ -32,7 +32,7 @@ Start a new Terminal session.
 
 Create a new project.
 
-    $ conda create --name training1 -python=3.12
+    $ conda create --name training1 python=3.12
     ...
 
     $ conda activate training1
@@ -45,7 +45,7 @@ Any time you start a new Terminal you will need to activate the appropriate cond
 
 Create a second project.
 
-    $ conda create --name training2 -python=3.9        <--- An older version of python
+    $ conda create --name training2 python=3.9        <--- An older version of python
     ...
 
     $ conda activate training2
